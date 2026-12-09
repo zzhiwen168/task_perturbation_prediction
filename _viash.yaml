@@ -125,8 +125,8 @@ viash_version: 0.9.0
 info:
   test_resources:
     - type: s3
-      path: s3://openproblems-data/resources/task_perturbation_prediction/datasets
-      dest: resources/datasets
+      path: s3://openproblems-bio/public/neurips-2023-competition/workflow-resources/neurips-2023-data
+      dest: resources/datasets/neurips-2023-data
 
 # set default labels
 config_mods: |
